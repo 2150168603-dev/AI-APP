@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #fff1f5;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+/* 左侧 */
+.sidebar {
+  width: 200px;
+  background: white;
+  padding: 10px;
+  border-right: 1px solid #ffd6e0;
+}
+
+.friend {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.friend img {
+  width: 30px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+/* 右侧 */
+.chatArea {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  padding: 10px;
+  background: white;
+  border-bottom: 1px solid #ffd6e0;
+}
+
+.chat {
+  flex: 1;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bubble {
+  padding: 10px;
+  border-radius: 20px;
+  max-width: 70%;
+}
+
+.ai {
+  background: white;
+}
+
+.user {
+  background: #ff6b9a;
+  color: white;
+  align-self: flex-end;
+}
+
+.inputBox {
+  display: flex;
+  padding: 10px;
+  background: white;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ffd6e0;
+}
+
+button {
+  margin-left: 10px;
+  background: #ff6b9a;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 0 20px;
+}
