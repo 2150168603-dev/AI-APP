@@ -22,16 +22,10 @@ export default async function handler(req, res) {
       return res.status(400).json({ reply: '缺少 message' });
     }
 
-    // 从环境变量获取 API 配置
-    const apiKey = process.env.DEEPSEEK_API_KEY || process.env.OPENAI_API_KEY;
-    const baseURL = process.env.DEEPSEEK_BASE_URL || process.env.OPENAI_BASE_URL || 'https://api.deepseek.com/v1';
-    const model = process.env.DEEPSEEK_MODEL || process.env.OPENAI_MODEL || 'deepseek-chat';
-
-    if (!apiKey) {
-      return res.status(500).json({ 
-        reply: '后端未配置 API_KEY，请在 Vercel 环境变量中设置 DEEPSEEK_API_KEY' 
-      });
-    }
+    // 直接使用 API 配置（已内置）
+    const apiKey = 'sk-6fe008d46a3e4ad4a33f0d4c8a5c616c';
+    const baseURL = 'https://api.deepseek.com/v1';
+    const model = 'deepseek-chat';
 
     // 调用 DeepSeek API
     const response = await fetch(`${baseURL}/chat/completions`, {
