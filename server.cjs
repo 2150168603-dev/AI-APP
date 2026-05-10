@@ -250,6 +250,7 @@ app.get(/.*/, (req, res) => {
 });
 
 const port = Number(process.env.PORT) || 3000;
-app.listen(port, () => {
+app.listen(port, '0.0.0.0', () => {
   console.log(`后端运行在 http://localhost:${port}`);
+  console.log(`局域网访问: http://192.168.214.98:${port}`);
 });
