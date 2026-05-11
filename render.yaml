@@ -2,9 +2,13 @@ services:
   - type: web
     name: aichatapp
     env: node
+    region: oregon
+    plan: free
     buildCommand: npm install && npm run build
     startCommand: node server.cjs
     envVars:
+      - key: NODE_ENV
+        value: production
       - key: NODE_VERSION
         value: 18
       - key: DEEPSEEK_API_KEY
